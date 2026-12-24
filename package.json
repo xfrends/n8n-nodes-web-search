@@ -1,0 +1,63 @@
+{
+	"name": "n8n-nodes-web-search",
+	"version": "0.1.0",
+	"description": "n8n community node that lets AI Agents and workflows search the web and news with Tavily, Brave Search, Serper or SearXNG",
+	"license": "MIT",
+	"homepage": "https://github.com/xfrends/n8n-nodes-web-search#readme",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"ai-agent",
+		"ai-tool",
+		"web-search",
+		"tavily",
+		"brave-search",
+		"serper",
+		"searxng"
+	],
+	"author": {
+		"name": "Frendi Triarista",
+		"email": "37647509+xfrends@users.noreply.github.com",
+		"url": "https://frendi.web.id"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/xfrends/n8n-nodes-web-search.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"test": "n8n-node build && node --test \"test/*.test.mjs\"",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/WebSearchTavilyApi.credentials.js",
+			"dist/credentials/WebSearchBraveApi.credentials.js",
+			"dist/credentials/WebSearchSerperApi.credentials.js",
+			"dist/credentials/WebSearchSearxngApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/WebSearch/WebSearch.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "^1.7.4",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

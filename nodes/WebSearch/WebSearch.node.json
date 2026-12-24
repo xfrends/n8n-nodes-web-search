@@ -1,0 +1,23 @@
+{
+	"node": "n8n-nodes-web-search.webSearch",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Utility", "Productivity"],
+	"alias": [
+		"search",
+		"google",
+		"internet",
+		"news",
+		"tavily",
+		"brave",
+		"serper",
+		"searxng",
+		"ai tool"
+	],
+	"resources": {
+		"credentialDocumentation": [
+			{ "url": "https://github.com/xfrends/n8n-nodes-web-search#credentials" }
+		],
+		"primaryDocumentation": [{ "url": "https://github.com/xfrends/n8n-nodes-web-search#readme" }]
+	}
+}
